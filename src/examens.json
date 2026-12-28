@@ -1,0 +1,2926 @@
+{
+"regions": [
+[
+"tanger",
+"Tanger-Tétouan-Al Hoceïma"
+],
+[
+"oriental",
+"L'Oriental"
+],
+[
+"fes",
+"Fès-Meknès"
+],
+[
+"rabat",
+"Rabat-Salé-Kénitra"
+],
+[
+"beni",
+"Béni Mellal-Khénifra"
+],
+[
+"casa",
+"Casablanca-Settat"
+],
+[
+"marrakech",
+"Marrakech-Safi"
+],
+[
+"draa",
+"Drâa-Tafilalet"
+],
+[
+"souss",
+"Souss-Massa"
+],
+[
+"guelmim",
+"Guelmim-Oued Noun"
+],
+[
+"laayoune",
+"Laâyoune-Sakia El Hamra"
+],
+[
+"dakhla",
+"Dakhla-Oued Ed-Dahab"
+]
+],
+"ma": {
+"regional": [
+{
+"r": "oriental",
+"y": 2026,
+"s": "https://www.9raya.ma/college/3ac/examen-regional",
+"p": 1
+},
+{
+"r": "fes",
+"y": 2026,
+"s": "https://drive.google.com/file/d/1AtOYJgtDka7IeqjEm6S230suM4Ec7UF_/view",
+"v": "https://youtu.be/VUwNL5KUDcY"
+},
+{
+"r": "rabat",
+"y": 2026,
+"s": "https://drive.google.com/file/d/14wKN5TQpSJTVxEKlkRgPcetrGoJ8_ef-/view",
+"v": "https://youtu.be/TvNm2NeIaBk"
+},
+{
+"r": "beni",
+"y": 2026,
+"s": "https://drive.google.com/file/d/1dws_ZqEHu6QNsRyJPg5Q5kzF3XznQOP7/view",
+"v": "https://youtu.be/_cw4PCB8k_s"
+},
+{
+"r": "casa",
+"y": 2026,
+"s": "https://drive.google.com/file/d/1HxyLW4fS4qh6Ge8XTXd1Ij9jV2IYyCJQ/view",
+"v": "https://youtu.be/SRCPOXIravI"
+},
+{
+"r": "marrakech",
+"y": 2026,
+"s": "https://drive.google.com/file/d/1GfkkRiWMr66JQf0cjvBN-4Lqqx0byIgy/view",
+"v": "https://youtu.be/mIrO--k8bNg"
+},
+{
+"r": "draa",
+"y": 2026,
+"s": "https://www.9raya.ma/college/3ac/examen-regional",
+"p": 1
+},
+{
+"r": "souss",
+"y": 2026,
+"s": "https://www.9raya.ma/college/3ac/examen-regional",
+"p": 1
+},
+{
+"r": "dakhla",
+"y": 2026,
+"s": "https://drive.google.com/file/d/17FoNaGcdehzAHFLecWcWoz_wrjZpYB_N/view",
+"v": "https://youtu.be/jtT-vdd0L4M"
+},
+{
+"r": "tanger",
+"y": 2025,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/06/Examen-regional-3APIC-Mathematiques-Tanger-Tetouan-AL-Hoceima-2025-ProfELHAMDAOUI.pdf",
+"c": "https://profelhamdaoui.com/corrige-examen-regional-3apic-maths-2025-tanger-tetouan-al-hoceima/",
+"v": "https://youtu.be/vU7VNVckL-8"
+},
+{
+"r": "oriental",
+"y": 2025,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2026/01/Examen-regional-3apic-Mathematiques-Oriental-2025-ProfELHAMDAOUI.pdf",
+"v": "https://youtu.be/KMu0BzWILEc"
+},
+{
+"r": "fes",
+"y": 2025,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/09/Sujet-Examen-Regional-Mathematiques-2025-3APIC-FES-MEKNES.pdf",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-3ac-math-2025-fes-meknes-corrige.pdf",
+"v": "https://youtu.be/K1ATputHWYw"
+},
+{
+"r": "rabat",
+"y": 2025,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2026/01/Examen-regional-3apic-Mathematiques-Rabat-2025-ProfELHAMDAOUI.pdf",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-3ac-math-2025-rabat-sale-kenitra-corrige.pdf",
+"v": "https://youtu.be/eobqeA68rF8"
+},
+{
+"r": "beni",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1k_pbB4eQ-IOdTgTeLi_xFuho1lYhAhpM/view",
+"v": "https://youtu.be/BjPu8L5q6pY"
+},
+{
+"r": "casa",
+"y": 2025,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/06/Examen-regional-3APIC-Mathematiques-Casablanca-Settat-2025-ProfELHAMDAOUI.pdf",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-3ac-math-2025-casablanca-settat-corrige.pdf",
+"v": "https://youtu.be/a5TafUG30dY"
+},
+{
+"r": "marrakech",
+"y": 2025,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/06/Examen-regional-3APIC-Mathematiques-Marrakech-Safi-2025-ProfELHAMDAOUI-1.pdf",
+"c": "https://profelhamdaoui.com/corrige-examen-regional-3apic-maths-2025-marrakech-safi/",
+"v": "https://youtu.be/yjfuEP6WPVA"
+},
+{
+"r": "draa",
+"y": 2025,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2026/01/Examen-regional-3apic-Mathematiques-Daraa-2025-ProfELHAMDAOUI.pdf",
+"v": "https://youtu.be/KAfBj6n6Gx4"
+},
+{
+"r": "souss",
+"y": 2025,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2026/01/Examen-regional-3apic-Mathematiques-Souss-2025-ProfELHAMDAOUI.pdf",
+"c": "https://drive.google.com/file/d/1oqXqAtXUwjQHxpyZj8keK7-GxBvjn52Z/view",
+"v": "https://youtu.be/rAtr7I00TBI"
+},
+{
+"r": "guelmim",
+"y": 2025,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/09/Examen-regional-3APIC-Mathematiques-Guelmim-Oued-Noun-2025-ProfELHAMDAOUI.pdf",
+"c": "https://profelhamdaoui.com/correction-examen-regional-mathematiques-2025-3apic-guelmim-oued-noun/",
+"v": "https://youtu.be/H5pDoYEG4mI"
+},
+{
+"r": "laayoune",
+"y": 2025,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2026/01/Examen-regional-3apic-Mathematiques-Laayoune-Sakia-Hamra-2025-ProfELHAMDAOUI.pdf",
+"v": "https://youtu.be/hV-jtES6JX0"
+},
+{
+"r": "dakhla",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1au2ThQxMzahSbSrgNKgyVVOJHTZGwbe4/view",
+"v": "https://youtu.be/aXsIogCrxCE"
+},
+{
+"r": "tanger",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Tanger-2024.pdf",
+"c": "https://profelhamdaoui.com/correction-examen-regional-mathematiques-2024-3apic-tanger-tetouan-al-hoceima/",
+"v": "https://youtu.be/kLnwD3ioZtw"
+},
+{
+"r": "oriental",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-ORIENTAL-2024.pdf",
+"v": "https://youtu.be/WAifwnvU7f0"
+},
+{
+"r": "fes",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Fes-Meknes-2024.pdf",
+"c": "https://drive.google.com/file/d/1b7EtjhW53m3izCydCqU8sVrHKdXq7qie/view",
+"v": "https://youtu.be/48RPuppkfhQ"
+},
+{
+"r": "rabat",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Tabat-2024.pdf",
+"c": "https://drive.google.com/file/d/1G4cIL-PT0aEbDOOynj4pCZgO3f-Nhmyd/view",
+"v": "https://youtu.be/YDe-laAH4lY"
+},
+{
+"r": "beni",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Beni-mellal-2024.pdf",
+"v": "https://www.youtube.com/watch?v=baA3ClRoFEY"
+},
+{
+"r": "casa",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Casablanca-2024.pdf",
+"c": "https://profelhamdaoui.com/correction-examen-regional-3apic-mathematiques-2024-casablanca-settat/",
+"v": "https://youtu.be/-hBEaxnor64"
+},
+{
+"r": "marrakech",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/09/Examen-Regional-Marrakech-Safi-2024-ProfELHAMDAOUI.pdf",
+"c": "https://profelhamdaoui.com/correction-examen-regional-3apic-mathematiques-2024-marrakech-safi/",
+"v": "https://www.youtube.com/watch?v=iyHsvgQrOVk"
+},
+{
+"r": "draa",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-DRAA-2024.pdf"
+},
+{
+"r": "souss",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Souss-2024.pdf",
+"c": "https://drive.google.com/file/d/195nzJLZRDU1eUUsW4BUdR_XnzdlSIp6Q/view"
+},
+{
+"r": "guelmim",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Guelmim-2024.pdf",
+"v": "https://youtu.be/5XimgqdCLKw"
+},
+{
+"r": "laayoune",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Laayoun-2024.pdf",
+"c": "https://drive.google.com/file/d/1DWhM-vrFE2siucuY2-ceH60zKRNV_qtY/view"
+},
+{
+"r": "dakhla",
+"y": 2024,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Dakhla-2024.pdf",
+"c": "https://drive.google.com/file/d/1a0H5IWh9OzvGUByUmqKMAyz0SFDFsXkr/view",
+"v": "https://youtu.be/3J4oEW06jmU"
+},
+{
+"r": "tanger",
+"y": 2023,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-regional-TANGER-Tetoune-3AC-2023.pdf",
+"v": "https://youtu.be/lnJt6sCFzTQ"
+},
+{
+"r": "oriental",
+"y": 2023,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-ORIENTAL-2023.pdf",
+"c": "https://drive.google.com/file/d/1CbNDJWfOAtQqq2RgQoBCpHaFvQ0alOYo/view",
+"v": "https://youtu.be/_epJFiKPkaY"
+},
+{
+"r": "fes",
+"y": 2023,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-FES-2023.pdf",
+"c": "https://drive.google.com/file/d/1N6vtV3oi8zUdhnNl2rGF4hZQiwrKQln5/view",
+"v": "https://youtu.be/QMbSHq_l_fw"
+},
+{
+"r": "rabat",
+"y": 2023,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-regional-3APIC-Maths-Rabat-2023.pdf",
+"v": "https://youtu.be/KxCmo_MpbWc"
+},
+{
+"r": "beni",
+"y": 2023,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-BENIMELLAL-2023.pdf",
+"c": "https://drive.google.com/file/d/1104tMo11oNkyH-mOZTFQfYM4LfdzKprI/view",
+"v": "https://youtu.be/gNXmE3G4MYo"
+},
+{
+"r": "casa",
+"y": 2023,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-MATHS-2023.pdf",
+"c": "https://profelhamdaoui.com/correction-examen-regional-3apic-mathematiques-2023-casablanca-settat/",
+"v": "https://youtu.be/nsOY9I03u7E"
+},
+{
+"r": "marrakech",
+"y": 2023,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Marrakech-2023-1-1.pdf",
+"c": "https://drive.google.com/file/d/1kC_1fxNWg07leBcs-yMmLG3DmOC4ZC6s/view",
+"v": "https://youtu.be/ionHfSaOHIg"
+},
+{
+"r": "draa",
+"y": 2023,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-DAARA-2023.pdf",
+"c": "https://drive.google.com/file/d/1XaVW1w1wvVbJfhe3i4amHod_MJ4AT8w3/view"
+},
+{
+"r": "souss",
+"y": 2023,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-regional-Souss-massa-2023-maths.pdf",
+"c": "https://drive.google.com/file/d/1UoftPpxYiAEF9ybibIohEIEUJkLyVh0Y/view",
+"v": "https://www.youtube.com/watch?v=yuEKKVk7siQ"
+},
+{
+"r": "guelmim",
+"y": 2023,
+"c": "https://drive.google.com/file/d/1GDoKbSqPaWBpQtXIV76bj_H7zkqqSRZ7/view",
+"v": "https://youtu.be/v486cqZggT4",
+"s": "https://drive.google.com/file/d/1GDGw0EFq3tHiXiJjg7CLqNu9Dl9nJLT5/view"
+},
+{
+"r": "laayoune",
+"y": 2023,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Laayoune-Sakia-El-Hamra-Regional-Maths-2023.pdf",
+"v": "https://youtu.be/YnLEKlsXcwc"
+},
+{
+"r": "dakhla",
+"y": 2023,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-DAKHLA-2023.pdf",
+"v": "https://youtu.be/JUEDcpzkAQ8"
+},
+{
+"r": "tanger",
+"y": 2022,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-TANGER-2022.pdf",
+"c": "https://drive.google.com/file/d/10F76TRbwiq8zq7cFPp9ZQKno8sbII6_h/view"
+},
+{
+"r": "oriental",
+"y": 2022,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Oriental-2022.pdf",
+"c": "https://drive.google.com/file/d/1TwDhHIlo5JSFacAsbwSrN5L9m3fZk3CD/view",
+"v": "https://youtu.be/D0y9ujKD_kI"
+},
+{
+"r": "fes",
+"y": 2022,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-FES-2022.pdf",
+"v": "https://youtu.be/2EFnLL4qmiY"
+},
+{
+"r": "rabat",
+"y": 2022,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-RABAT-2022.pdf",
+"c": "https://drive.google.com/file/d/1RhL4iOZfmuxvlNSnaWSJG_wBhZ60kY7_/view",
+"v": "https://youtu.be/n-IGFmP89WA"
+},
+{
+"r": "beni",
+"y": 2022,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-BENI-MELLAL-2022.pdf",
+"c": "https://drive.google.com/file/d/1Oc2O4QQycp7MX8K2fzSHS5QjxJw8nBzE/view",
+"v": "https://www.youtube.com/watch?v=uVpnuiKBlKM"
+},
+{
+"r": "casa",
+"y": 2022,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-CASA-2022.pdf",
+"c": "https://drive.google.com/file/d/1QMX388nD5cNw_NSToXMbyGP2IogWvS9i/view",
+"v": "https://youtu.be/UNCV2YHKHUs"
+},
+{
+"r": "marrakech",
+"y": 2022,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Marrakech-2022.pdf",
+"c": "https://drive.google.com/file/d/13citMD0fk-RKcAM_x5MeATgWx_Yu3ENy/view"
+},
+{
+"r": "draa",
+"y": 2022,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-DRAA-2022.pdf",
+"c": "https://drive.google.com/file/d/1XSQgHFD1mxMwGrdFPIk1SYG8ZjIF2ThL/view"
+},
+{
+"r": "souss",
+"y": 2022,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-SOUSS-2022.pdf",
+"c": "https://drive.google.com/file/d/1YDfQKaua5VhGCrbMu2n9ytkTLRo3wRfQ/view"
+},
+{
+"r": "guelmim",
+"y": 2022,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Guelmim-2022.pdf",
+"c": "https://drive.google.com/file/d/12F4BEOtW7CAplOxjnsPWgECgGQ3X6Gmo/view"
+},
+{
+"r": "laayoune",
+"y": 2022,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-LAAYOUNE-2022.pdf"
+},
+{
+"r": "tanger",
+"y": 2021,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-TANGER-2021.pdf",
+"c": "https://drive.google.com/file/d/10L_gCqQ4LVcc13DW-uhSIFavcAmvSgHO/view",
+"v": "https://youtu.be/tLH3xPWJwmw"
+},
+{
+"r": "oriental",
+"y": 2021,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-Oriental-2021.pdf"
+},
+{
+"r": "rabat",
+"y": 2021,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-RABAT-2021.pdf",
+"c": "https://drive.google.com/file/d/1J1m4NlyUKci7_Ic9o5-l1MB-5SkzWF0g/view"
+},
+{
+"r": "beni",
+"y": 2021,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-BENI-MELLAL-2021.pdf"
+},
+{
+"r": "casa",
+"y": 2021,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-CASA-2021.pdf",
+"c": "https://drive.google.com/file/d/1E05X-rC48NQvIG8OXPAhC3h5kqHRB_11/view"
+},
+{
+"r": "draa",
+"y": 2021,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-DRAA-2021.pdf",
+"c": "https://drive.google.com/file/d/1MwNAfBP82pp4Avn7KohEAC0I-yKwn8R3/view"
+},
+{
+"r": "souss",
+"y": 2021,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-SOUSS-2021.pdf",
+"c": "https://drive.google.com/file/d/1iB8-lu1olppDnQUEmfEslXdbsH1tTBk6/view"
+},
+{
+"r": "guelmim",
+"y": 2021,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-GUELMIM-2021.pdf",
+"c": "https://drive.google.com/file/d/1-T2ZCfhr-PZIRNI2QCf0e-4bjexoJV96/view"
+},
+{
+"r": "laayoune",
+"y": 2021,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-LAAYOUNE-2021.pdf"
+},
+{
+"r": "dakhla",
+"y": 2021,
+"s": "https://profelhamdaoui.com/wp-content/uploads/2025/01/Examen-Regional-Maths-3APIC-DAKHLA-2021.pdf",
+"c": "https://drive.google.com/file/d/1Yoz3VDOgRfdFhDp_qIoPiDAvsVhCvMx1/view"
+}
+],
+"local": [
+{
+"n": "Hassan Bnou Tabet Tanger",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1Malrzj7utlHRyLYhcHPBpvPH6fAtTYev/view",
+"c": "https://drive.google.com/file/d/1E2bL2WPzUGde7dU-c07-4rPXENrgc_kJ/view"
+},
+{
+"n": "Tensift",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1kdgp15sc9v1EMVqBqcIdN8eObouoHyUG/view",
+"c": "https://drive.google.com/file/d/1Q1onF8x9xVsF5OBfiKyTe4f72_o0KBde/view"
+},
+{
+"n": "Al Housna",
+"y": 2024,
+"s": "https://drive.google.com/file/d/183SNITgD-BSKpLFvwD2By4gyYV2jNgZS/view",
+"c": "https://drive.google.com/file/d/18Jy0cNMZvej0r4yYhXwSHJi7ct0CGAJ3/view"
+},
+{
+"n": "ZERKTOUNI Taourirt",
+"y": 2023,
+"s": "https://drive.google.com/file/d/15QxYrehARstBNpso9ed4X60cEktvQYp0/view",
+"c": "https://drive.google.com/file/d/1yO6NCBCWVZtW8Q7rzZd8v7E_wGxYKCSa/view"
+},
+{
+"n": "El Ghazali",
+"y": 2022,
+"s": "https://drive.google.com/file/d/1HHon2A5k6J23qcGcCYKSQSSmUFRgiF-n/view",
+"c": "https://drive.google.com/file/d/1HS194SlTa16IU2R1Ymx3Fi6CfleBw1Zy/view"
+},
+{
+"n": "Abdelkrim Ed Daoudi",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1MfUEULe7eCzDNnkQ-HIfjluKUYZstF6K/view"
+},
+{
+"n": "Alouz",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1IfVj0DyPyPNZvTgnyJ--ZgfPnHX1y98C/view"
+},
+{
+"n": "Dakhla Tiznit",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1KT47Cotstu0NzX38CGo4cMXMSFmkMI89/view"
+},
+{
+"n": "Ibn Maja Tiznit",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1MOyvrlt9RBO4PSKId-fEwvoB7tcFacvx/view"
+},
+{
+"n": "Ibn Sina Essaouira",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1smX6rbHyOKIoPoGLa9TMXFzgle2HZfBv/view"
+},
+{
+"n": "Manart Al Firdaous",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1NqakStHpcfdERAgmvs9Vpjf9UdMqK8wr/view"
+},
+{
+"n": "Modèle 1",
+"y": 2025,
+"s": "https://drive.google.com/file/d/11tBxAQQHSZkP1WtLbAQG8cGrlpOB-UC0/view",
+"m": 1
+},
+{
+"n": "Modèle 2",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1s7ASXWqqE-5DcndsjDUq_pkW_uuy7fbr/view",
+"m": 1
+},
+{
+"n": "Oulad Moumna",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1x1OEDXBcJLb_xLz_uwjJpMriOvmZsOXX/view"
+},
+{
+"n": "Yaacoub El Mansour",
+"y": 2025,
+"s": "https://drive.google.com/file/d/1NtDUDuPrQKvICg56BCr56aPJSp3iUajN/view"
+},
+{
+"n": "Tensift",
+"y": 2024,
+"s": "https://drive.google.com/file/d/1keXilJN9xmCbvsemxTa4N-KwzvIQPc_h/view"
+},
+{
+"n": "Zineb Annafzaouia Khemesset",
+"y": 2024,
+"s": "https://drive.google.com/file/d/1Mkao28_gpWTRamQ9gGURkNkyjkmoD_V0/view"
+},
+{
+"n": "Attacharouk",
+"y": 2023,
+"s": "https://drive.google.com/file/d/1OUjk6xUIT2lAYVCLdrJes5YuSiqI56-g/view"
+},
+{
+"n": "Attakadoum Guercif",
+"y": 2023,
+"s": "https://drive.google.com/file/d/1cOrXOX-d-bbZTpv3doe9l5GWcrcMy3hT/view"
+},
+{
+"n": "Dakhla Taroudant",
+"y": 2023,
+"s": "https://drive.google.com/file/d/1AZhup8gfvVtpNTB3wQLjAIAiidLkkS36/view"
+},
+{
+"n": "Elarki",
+"y": 2023,
+"s": "https://elaraki.ac.ma/examens/ce9/ce9mat1sem2223.pdf"
+},
+{
+"n": "GPK L’EXCELLENCE",
+"y": 2023,
+"s": "https://drive.google.com/file/d/18MAQuXdJjssxQbwn1ic-6lwDmGk4YhWJ/view"
+},
+{
+"n": "Koutoubia",
+"y": 2023,
+"s": "https://drive.google.com/file/d/1hWEkuD3xA82Kz8OajSqrWPcqG2bZwNyP/view"
+},
+{
+"n": "Timtig Zagoura",
+"y": 2023,
+"s": "https://drive.google.com/file/d/1Mk2emmwWaoMzxuQw_EOFEByU-XoHMnrd/view"
+},
+{
+"n": "Yanboue Ennour",
+"y": 2023,
+"s": "https://drive.google.com/file/d/18USVx8U5bigcWiQY4BMe7Mu4e3YaM3mw/view"
+},
+{
+"n": "Attakadoum Guercif",
+"y": 2022,
+"s": "https://drive.google.com/file/d/1c_hUTaeRelGg43NoExQNPUm5u5EgxNB6/view"
+},
+{
+"n": "Collège Ibn Maja",
+"y": 2022,
+"s": "https://drive.google.com/file/d/18p-03hTV38d-qXSQ8hldf8u4K768Hvu2/view"
+},
+{
+"n": "Ibnou Sina",
+"y": 2022,
+"s": "https://drive.google.com/file/d/1wSGLNoI0uVvT4nTYmNJONeghqH5Rbz1m/view"
+},
+{
+"n": "Jeunes Pousses",
+"y": 2022,
+"s": "https://drive.google.com/file/d/18ooav6dj_uXj32u7VuYomqmk5ahTxiFa/view"
+},
+{
+"n": "Les Oliviers",
+"y": 2022,
+"s": "https://drive.google.com/file/d/18M7VykrPMHVKSxlSvf-nN-NcawaXJZfC/view"
+},
+{
+"n": "Omar Ibn Al Khattab Berkane",
+"y": 2022,
+"s": "https://drive.google.com/file/d/11lfWkyMiXE9ovksVJs-SFJuVldRVxtDD/view"
+},
+{
+"n": "Tan-Tan",
+"y": 2022,
+"s": "https://drive.google.com/file/d/1lsUYX9LSivLp8-P_dDyAenQAdHUmg2Zn/view"
+},
+{
+"n": "Tensift",
+"y": 2022,
+"s": "https://drive.google.com/file/d/1wHWyfSwL6wkhGuKcGrcoEG_e-5wXyUaT/view"
+},
+{
+"n": "Elarki",
+"y": 2021,
+"s": "https://elaraki.ac.ma/examens/ce9/ce9mat1sem2021.pdf"
+},
+{
+"n": "Collège Ibn Maja",
+"y": 2020,
+"s": "https://drive.google.com/file/d/11o8lekJtMwzn6ITPNTgYkJv5WXvfyogE/view"
+},
+{
+"n": "Collège Mohamed Elqorri",
+"y": 2020,
+"s": "https://drive.google.com/file/d/1kPoiuZIl8YWu8vAZ3MDBdsOITOmY8xzN/view"
+},
+{
+"n": "Hassan Premier",
+"y": 2020,
+"s": "https://drive.google.com/file/d/11s5XfSTQv5-3wHmnaRf2G_l3wjgMMY04/view"
+},
+{
+"n": "Molay Tahar Ben Abdelkrim",
+"y": 2020,
+"s": "https://drive.google.com/file/d/1iL5ai1Emrx6fg6Dy70hEK2uxnYfWbr8T/view"
+},
+{
+"n": "Sidi Ahmed Bennaji",
+"y": 2020,
+"s": "https://drive.google.com/file/d/1HCAFlOsWN6yCZaHp9MAiy5q5t1stRODE/view"
+}
+]
+},
+"pc": {
+"regional": [
+{
+"r": "tanger",
+"y": 2026,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2026#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "fes",
+"y": 2026,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2026#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "rabat",
+"y": 2026,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2026#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "casa",
+"y": 2026,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2026#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "marrakech",
+"y": 2026,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2026#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "draa",
+"y": 2026,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2026#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "souss",
+"y": 2026,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2026#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "tanger",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146356"
+},
+{
+"r": "oriental",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146357"
+},
+{
+"r": "fes",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146358",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-3ac-pc-2025-fes-meknes-corrige.pdf"
+},
+{
+"r": "rabat",
+"y": 2025,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2025#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "beni",
+"y": 2025,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2025#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "casa",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146359",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-3ac-pc-2025-casablanca-settat-corrige.pdf"
+},
+{
+"r": "marrakech",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146360",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-3ac-pc-2025-marrakech-safi-corrige.pdf"
+},
+{
+"r": "draa",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146361"
+},
+{
+"r": "souss",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146355"
+},
+{
+"r": "guelmim",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146362"
+},
+{
+"r": "laayoune",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146363"
+},
+{
+"r": "dakhla",
+"y": 2025,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2025#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "tanger",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146345",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-physique-chimie"
+},
+{
+"r": "fes",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146346",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-physique-chimie"
+},
+{
+"r": "rabat",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146347"
+},
+{
+"r": "casa",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146348"
+},
+{
+"r": "marrakech",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146350",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-physique-chimie"
+},
+{
+"r": "draa",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146349"
+},
+{
+"r": "souss",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146351",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-physique-chimie"
+},
+{
+"r": "guelmim",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146352"
+},
+{
+"r": "laayoune",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146353",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-physique-chimie"
+},
+{
+"r": "tanger",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146341"
+},
+{
+"r": "fes",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "casa",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146342"
+},
+{
+"r": "marrakech",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146343"
+},
+{
+"r": "souss",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-physique-chimie",
+"p": 1
+},
+{
+"r": "tanger",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146328",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-physique-chimie"
+},
+{
+"r": "oriental",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146329",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-physique-chimie"
+},
+{
+"r": "fes",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146330",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-physique-chimie"
+},
+{
+"r": "rabat",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146331",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-physique-chimie"
+},
+{
+"r": "beni",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146332",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-physique-chimie"
+},
+{
+"r": "casa",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146333",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-physique-chimie"
+},
+{
+"r": "marrakech",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146334",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-physique-chimie"
+},
+{
+"r": "draa",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146335",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-physique-chimie"
+},
+{
+"r": "souss",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146336",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-physique-chimie"
+},
+{
+"r": "guelmim",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146337",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-physique-chimie"
+},
+{
+"r": "laayoune",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146338"
+},
+{
+"r": "dakhla",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146339",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-physique-chimie"
+},
+{
+"r": "tanger",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144372",
+"c": "https://www.alloschool.com/element/144373"
+},
+{
+"r": "oriental",
+"y": 2021,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2021#matiere-physique-chimie",
+"p": 1,
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2021#matiere-physique-chimie"
+},
+{
+"r": "fes",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144379",
+"c": "https://www.alloschool.com/element/144380"
+},
+{
+"r": "rabat",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144383",
+"c": "https://www.alloschool.com/element/144384"
+},
+{
+"r": "beni",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144381",
+"c": "https://www.alloschool.com/element/144382"
+},
+{
+"r": "casa",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144387",
+"c": "https://www.alloschool.com/element/144388"
+},
+{
+"r": "marrakech",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144371",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2021#matiere-physique-chimie"
+},
+{
+"r": "draa",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144385",
+"c": "https://www.alloschool.com/element/144386"
+},
+{
+"r": "souss",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144367",
+"c": "https://www.alloschool.com/element/144368"
+},
+{
+"r": "guelmim",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144369",
+"c": "https://www.alloschool.com/element/144370"
+},
+{
+"r": "laayoune",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144378",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2021#matiere-physique-chimie"
+},
+{
+"r": "dakhla",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144374",
+"c": "https://www.alloschool.com/element/144376"
+}
+],
+"local": [
+{
+"y": 2026,
+"n": "Sujet 1",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2026,
+"n": "Sujet 2",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2025,
+"n": "Alouz",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2025,
+"n": "Alouz 2",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2025,
+"n": "Sujet 1",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2025,
+"n": "Sujet 2",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2025,
+"n": "Sujet 3",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2025,
+"n": "Sujet 4",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2025,
+"n": "Sujet 5",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2025,
+"n": "Sujet 6",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2025,
+"n": "Sujet 7",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2025,
+"n": "Sujet 8",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2023,
+"n": "Sujet 1",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Zerktouni",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Yaacoub El Mansour, Nador",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 2020,
+"n": "Collège Zerktouni",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-physique-chimie",
+"p": 1
+},
+{
+"y": 0,
+"n": "Examen local 1",
+"s": "https://www.alloschool.com/element/121450",
+"vp": "https://www.alloschool.com/element/121455"
+},
+{
+"y": 0,
+"n": "Examen local 2",
+"s": "https://www.alloschool.com/element/121451",
+"vp": "https://www.alloschool.com/element/121852"
+},
+{
+"y": 0,
+"n": "Examen local 3",
+"s": "https://www.alloschool.com/element/121471",
+"vp": "https://www.alloschool.com/element/121928"
+},
+{
+"y": 0,
+"n": "Examen local 4",
+"s": "https://www.alloschool.com/element/132142",
+"vp": "https://www.alloschool.com/element/133664"
+},
+{
+"y": 0,
+"n": "Examen local 5",
+"s": "https://www.alloschool.com/element/132143",
+"vp": "http://www.alloschool.com/element/133667"
+},
+{
+"y": 0,
+"n": "Autres examens locaux (73 documents)",
+"s": "https://www.9raya.ma/college/3ac/physique-chimie/devoirs-et-examens/page-7#groupe-local",
+"p": 1
+}
+]
+},
+"svt": {
+"regional": [
+{
+"r": "tanger",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146393"
+},
+{
+"r": "oriental",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146394"
+},
+{
+"r": "rabat",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146395",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-3ac-svt-2025-rabat-sale-kenitra-corrige.pdf"
+},
+{
+"r": "beni",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146396",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2025#matiere-svt"
+},
+{
+"r": "casa",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146397",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-3ac-svt-2025-casablanca-settat-corrige.pdf"
+},
+{
+"r": "marrakech",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146398",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-3ac-svt-2025-marrakech-safi-corrige.pdf"
+},
+{
+"r": "draa",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146399"
+},
+{
+"r": "souss",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146400"
+},
+{
+"r": "laayoune",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146401"
+},
+{
+"r": "tanger",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146381"
+},
+{
+"r": "oriental",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146382"
+},
+{
+"r": "fes",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146383"
+},
+{
+"r": "rabat",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146384"
+},
+{
+"r": "beni",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146385"
+},
+{
+"r": "casa",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146386"
+},
+{
+"r": "marrakech",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146387"
+},
+{
+"r": "draa",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146388"
+},
+{
+"r": "souss",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146389"
+},
+{
+"r": "guelmim",
+"y": 2024,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-svt",
+"p": 1
+},
+{
+"r": "laayoune",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146390"
+},
+{
+"r": "dakhla",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146391"
+},
+{
+"r": "tanger",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt",
+"p": 1,
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt"
+},
+{
+"r": "oriental",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt",
+"p": 1
+},
+{
+"r": "fes",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt",
+"p": 1,
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt"
+},
+{
+"r": "rabat",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt",
+"p": 1
+},
+{
+"r": "beni",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt",
+"p": 1,
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt"
+},
+{
+"r": "casa",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146378",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt"
+},
+{
+"r": "marrakech",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146379"
+},
+{
+"r": "draa",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt",
+"p": 1
+},
+{
+"r": "souss",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt",
+"p": 1
+},
+{
+"r": "guelmim",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-svt",
+"p": 1
+},
+{
+"r": "tanger",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146365",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-svt"
+},
+{
+"r": "oriental",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146366",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-svt"
+},
+{
+"r": "fes",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146367",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-svt"
+},
+{
+"r": "rabat",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146368",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-svt"
+},
+{
+"r": "beni",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146369",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-svt"
+},
+{
+"r": "casa",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146370",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-svt"
+},
+{
+"r": "marrakech",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146372",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-svt"
+},
+{
+"r": "draa",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146371",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-svt"
+},
+{
+"r": "souss",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146373",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-svt"
+},
+{
+"r": "guelmim",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146374",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-svt"
+},
+{
+"r": "laayoune",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146375"
+},
+{
+"r": "dakhla",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146376"
+},
+{
+"r": "tanger",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144424",
+"c": "https://www.alloschool.com/element/144425"
+},
+{
+"r": "rabat",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144411",
+"c": "https://www.alloschool.com/element/144412"
+},
+{
+"r": "beni",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144413",
+"c": "https://www.alloschool.com/element/144414"
+},
+{
+"r": "casa",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144409",
+"c": "https://www.alloschool.com/element/144410"
+},
+{
+"r": "marrakech",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144420"
+},
+{
+"r": "draa",
+"y": 2021,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2021#matiere-svt",
+"p": 1,
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2021#matiere-svt"
+},
+{
+"r": "souss",
+"y": 2021,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2021#matiere-svt",
+"p": 1,
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2021#matiere-svt"
+},
+{
+"r": "guelmim",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144422",
+"c": "https://www.alloschool.com/element/144423"
+},
+{
+"r": "laayoune",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144415",
+"c": "https://www.alloschool.com/element/144416"
+},
+{
+"r": "dakhla",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144417",
+"c": "https://www.alloschool.com/element/144419"
+}
+],
+"local": [
+{
+"y": 2024,
+"n": "El Fath",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-svt",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-svt",
+"p": 1
+},
+{
+"y": 2023,
+"n": "Ibn Toufail",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-svt",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-svt",
+"p": 1
+},
+{
+"y": 2020,
+"n": "Alwahda",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-svt",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-svt",
+"p": 1
+},
+{
+"y": 2020,
+"n": "Elfath",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-svt",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-svt",
+"p": 1
+},
+{
+"y": 2020,
+"n": "Mohamed Derfoufi, Taroudant",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-svt",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-svt",
+"p": 1
+},
+{
+"y": 0,
+"n": "Examen local 1",
+"s": "https://www.alloschool.com/element/122502",
+"vp": "https://www.alloschool.com/element/121860"
+},
+{
+"y": 0,
+"n": "Examen local 2",
+"s": "https://www.alloschool.com/element/122503",
+"vp": "https://www.alloschool.com/element/121862"
+},
+{
+"y": 0,
+"n": "Examen local 3",
+"s": "https://www.alloschool.com/element/122504",
+"vp": "https://www.alloschool.com/element/121931"
+},
+{
+"y": 0,
+"n": "Examen local 4",
+"s": "https://www.alloschool.com/element/132074",
+"vp": "https://www.alloschool.com/element/132177"
+},
+{
+"y": 0,
+"n": "Examen local 5",
+"s": "https://www.alloschool.com/element/132075",
+"vp": "https://www.alloschool.com/element/132179"
+},
+{
+"y": 0,
+"n": "Autres examens locaux (83 documents)",
+"s": "https://www.9raya.ma/college/3ac/svt/devoirs-et-examens/page-5#groupe-local",
+"p": 1
+}
+]
+},
+"ar": {
+"regional": [
+{
+"r": "tanger",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146444"
+},
+{
+"r": "oriental",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146445",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-arabe-3ac-2025-oriental-corrige.pdf"
+},
+{
+"r": "casa",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146446",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-arabe-3ac-2025-casablanca-settat-corrige.pdf"
+},
+{
+"r": "marrakech",
+"y": 2025,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2025#matiere-arabe",
+"p": 1
+},
+{
+"r": "draa",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146447"
+},
+{
+"r": "souss",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146448"
+},
+{
+"r": "laayoune",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146449"
+},
+{
+"r": "fes",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146439",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-arabe"
+},
+{
+"r": "casa",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146440"
+},
+{
+"r": "marrakech",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146441",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-arabe"
+},
+{
+"r": "laayoune",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146442"
+},
+{
+"r": "tanger",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146437",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-arabe"
+},
+{
+"r": "oriental",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146434",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-arabe"
+},
+{
+"r": "fes",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146431"
+},
+{
+"r": "beni",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-arabe",
+"p": 1
+},
+{
+"r": "casa",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146427",
+"c": "https://www.alloschool.com/element/146428"
+},
+{
+"r": "marrakech",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146433"
+},
+{
+"r": "draa",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146430",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-arabe"
+},
+{
+"r": "souss",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146435",
+"c": "https://www.alloschool.com/element/146436"
+},
+{
+"r": "guelmim",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146432",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-arabe"
+},
+{
+"r": "dakhla",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146429"
+},
+{
+"r": "tanger",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146418",
+"c": "https://www.alloschool.com/element/146417"
+},
+{
+"r": "oriental",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146410",
+"c": "https://www.alloschool.com/element/146409"
+},
+{
+"r": "fes",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146420",
+"c": "https://www.alloschool.com/element/146419"
+},
+{
+"r": "rabat",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146408",
+"c": "https://www.alloschool.com/element/146407"
+},
+{
+"r": "beni",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146413",
+"c": "https://www.alloschool.com/element/146412"
+},
+{
+"r": "casa",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146406",
+"c": "https://www.alloschool.com/element/146405"
+},
+{
+"r": "marrakech",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146424",
+"c": "https://www.alloschool.com/element/146423"
+},
+{
+"r": "draa",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146414",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-arabe"
+},
+{
+"r": "souss",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146416",
+"c": "https://www.alloschool.com/element/146415"
+},
+{
+"r": "guelmim",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146422",
+"c": "https://www.alloschool.com/element/146421"
+},
+{
+"r": "laayoune",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146411",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-arabe"
+},
+{
+"r": "dakhla",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146404",
+"c": "https://www.alloschool.com/element/146403"
+},
+{
+"r": "tanger",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144186",
+"c": "https://www.alloschool.com/element/144187"
+},
+{
+"r": "oriental",
+"y": 2021,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2021#matiere-arabe",
+"p": 1
+},
+{
+"r": "fes",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144173",
+"c": "https://www.alloschool.com/element/144174"
+},
+{
+"r": "rabat",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144175",
+"c": "https://www.alloschool.com/element/144176"
+},
+{
+"r": "beni",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144177",
+"c": "https://www.alloschool.com/element/144178"
+},
+{
+"r": "casa",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144171",
+"c": "https://www.alloschool.com/element/144172"
+},
+{
+"r": "marrakech",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144185"
+},
+{
+"r": "draa",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144167",
+"c": "https://www.alloschool.com/element/144168"
+},
+{
+"r": "souss",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144169",
+"c": "https://www.alloschool.com/element/144170"
+},
+{
+"r": "guelmim",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144183",
+"c": "https://www.alloschool.com/element/144184"
+},
+{
+"r": "laayoune",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144181",
+"c": "https://www.alloschool.com/element/144182"
+},
+{
+"r": "dakhla",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144179",
+"c": "https://www.alloschool.com/element/144180"
+}
+],
+"local": [
+{
+"y": 2025,
+"n": "محمد الدرفوفي، تارودانت",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-arabe",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-arabe",
+"p": 1
+},
+{
+"y": 2023,
+"n": "تانسيفت",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-arabe",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-arabe",
+"p": 1
+},
+{
+"y": 2022,
+"n": "اليوسفية",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-arabe",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-arabe",
+"p": 1
+},
+{
+"y": 0,
+"n": "نموذج امتحان محلي 1",
+"s": "https://www.alloschool.com/element/132526",
+"vp": "https://www.alloschool.com/element/133266"
+},
+{
+"y": 0,
+"n": "نموذج امتحان محلي 2",
+"s": "https://www.alloschool.com/element/132527",
+"vp": "https://www.alloschool.com/element/133267"
+},
+{
+"y": 0,
+"n": "نموذج امتحان محلي 3",
+"s": "https://www.alloschool.com/element/132528",
+"vp": "https://www.alloschool.com/element/133294"
+},
+{
+"y": 0,
+"n": "Autres examens locaux (47 documents)",
+"s": "https://www.9raya.ma/college/3ac/arabe/devoirs-et-examens/page-4#groupe-local",
+"p": 1
+}
+]
+},
+"fr": {
+"regional": [
+{
+"r": "tanger",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146485",
+"c": "https://www.alloschool.com/element/146487"
+},
+{
+"r": "oriental",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146484",
+"c": "https://www.alloschool.com/element/146486"
+},
+{
+"r": "laayoune",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146483"
+},
+{
+"r": "tanger",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146477"
+},
+{
+"r": "fes",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146479",
+"c": "https://www.dreamjob.ma/wp-content/uploads/2026/11/examen-regional-francais-3ac-2024-fes-meknes-corrige.pdf"
+},
+{
+"r": "marrakech",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146478"
+},
+{
+"r": "draa",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146480"
+},
+{
+"r": "souss",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146476"
+},
+{
+"r": "laayoune",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146481"
+},
+{
+"r": "tanger",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146473",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-francais"
+},
+{
+"r": "oriental",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146474",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-francais"
+},
+{
+"r": "fes",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146464",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-francais"
+},
+{
+"r": "beni",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146465"
+},
+{
+"r": "casa",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146466",
+"c": "https://www.alloschool.com/element/146467"
+},
+{
+"r": "marrakech",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146468"
+},
+{
+"r": "draa",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146469",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-francais"
+},
+{
+"r": "souss",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146470",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-francais"
+},
+{
+"r": "guelmim",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146471"
+},
+{
+"r": "dakhla",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146472"
+},
+{
+"r": "tanger",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146451"
+},
+{
+"r": "fes",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146452",
+"c": "https://www.alloschool.com/element/146453"
+},
+{
+"r": "beni",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146454",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-francais"
+},
+{
+"r": "casa",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146455",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-francais"
+},
+{
+"r": "marrakech",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146456"
+},
+{
+"r": "draa",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146458",
+"c": "https://www.alloschool.com/element/146457"
+},
+{
+"r": "souss",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146459",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-francais"
+},
+{
+"r": "guelmim",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146460",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-francais"
+},
+{
+"r": "laayoune",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146461"
+},
+{
+"r": "dakhla",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146462",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-francais"
+},
+{
+"r": "tanger",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144450",
+"c": "https://www.alloschool.com/element/144451"
+},
+{
+"r": "fes",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144465",
+"c": "https://www.alloschool.com/element/144466"
+},
+{
+"r": "rabat",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144463",
+"c": "https://www.alloschool.com/element/144464"
+},
+{
+"r": "beni",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144461",
+"c": "https://www.alloschool.com/element/144462"
+},
+{
+"r": "casa",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144455",
+"c": "https://www.alloschool.com/element/144456"
+},
+{
+"r": "marrakech",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144452"
+},
+{
+"r": "draa",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144459",
+"c": "https://www.alloschool.com/element/144460"
+},
+{
+"r": "souss",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144457",
+"c": "https://www.alloschool.com/element/144458"
+},
+{
+"r": "guelmim",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144453",
+"c": "https://www.alloschool.com/element/144454"
+},
+{
+"r": "laayoune",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144446",
+"c": "https://www.alloschool.com/element/144447"
+},
+{
+"r": "dakhla",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144448",
+"c": "https://www.alloschool.com/element/144449"
+}
+],
+"local": [
+{
+"y": 2025,
+"n": "Al Louz, Afourer",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Taoughilt",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Chbanat",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Chbanat 2",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Mahdi Ibn Toumert",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Qadi Ayyad",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Sid Omar Lhadi",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Dar El Asslouji",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Ennahda",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Abdelmalek Saadi",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Jabir Ibn Hayyan",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2022,
+"n": "Bir Talib",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 2021,
+"n": "Al Massira",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-francais",
+"p": 1
+},
+{
+"y": 0,
+"n": "Examen local 1",
+"s": "https://www.alloschool.com/element/132252",
+"vp": "https://www.alloschool.com/element/132687"
+},
+{
+"y": 0,
+"n": "Examen local 2",
+"s": "http://www.alloschool.com/element/132253",
+"vp": "https://www.alloschool.com/element/132700"
+},
+{
+"y": 0,
+"n": "Examen local 3",
+"s": "http://www.alloschool.com/element/132254",
+"vp": "https://www.alloschool.com/element/132749"
+},
+{
+"y": 0,
+"n": "Examen local 4",
+"s": "http://www.alloschool.com/element/132255",
+"vp": "https://www.alloschool.com/element/133069"
+},
+{
+"y": 0,
+"n": "Examen local 5",
+"s": "http://www.alloschool.com/element/132256",
+"vp": "https://www.alloschool.com/element/135604"
+},
+{
+"y": 0,
+"n": "Autres examens locaux (117 documents)",
+"s": "https://www.9raya.ma/college/3ac/francais/devoirs-et-examens/page-3#groupe-local",
+"p": 1
+}
+]
+},
+"en": {
+"regional": [],
+"local": [
+{
+"y": 2025,
+"n": "Alouz, Afourer",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-anglais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-anglais",
+"p": 1
+},
+{
+"y": 2025,
+"n": "Alouz 2, Afourer",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-anglais",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-anglais",
+"p": 1
+},
+{
+"y": 0,
+"n": "Local exam 1",
+"s": "https://www.alloschool.com/element/132520",
+"vp": "https://www.alloschool.com/element/132845"
+},
+{
+"y": 0,
+"n": "Local exam 2",
+"s": "http://www.alloschool.com/element/132521",
+"vp": "http://www.alloschool.com/element/132846"
+},
+{
+"y": 0,
+"n": "Local exam 3",
+"s": "http://www.alloschool.com/element/132522",
+"vp": "http://www.alloschool.com/element/132847"
+},
+{
+"y": 0,
+"n": "Local exam 4",
+"s": "http://www.alloschool.com/element/132523",
+"vp": "https://www.alloschool.com/element/133323"
+},
+{
+"y": 0,
+"n": "Local exam 5",
+"s": "http://www.alloschool.com/element/132525",
+"vp": "https://www.alloschool.com/element/133324"
+},
+{
+"y": 0,
+"n": "Autres examens locaux (19 documents)",
+"s": "https://www.9raya.ma/college/3ac/anglais/devoirs-et-examens/page-2#groupe-local",
+"p": 1
+}
+]
+},
+"hg": {
+"regional": [
+{
+"r": "tanger",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146528"
+},
+{
+"r": "oriental",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146525"
+},
+{
+"r": "beni",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146527"
+},
+{
+"r": "marrakech",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146529"
+},
+{
+"r": "laayoune",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146526"
+},
+{
+"r": "fes",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146521",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-histoire-geographie"
+},
+{
+"r": "casa",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146519",
+"c": "https://www.alloschool.com/element/146518"
+},
+{
+"r": "marrakech",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146523",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-histoire-geographie"
+},
+{
+"r": "guelmim",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146522"
+},
+{
+"r": "laayoune",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146520",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-histoire-geographie"
+},
+{
+"r": "tanger",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146503",
+"c": "https://www.alloschool.com/element/146504"
+},
+{
+"r": "oriental",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146505",
+"c": "https://www.alloschool.com/element/146506"
+},
+{
+"r": "fes",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146507",
+"c": "https://www.alloschool.com/element/146508"
+},
+{
+"r": "beni",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146509"
+},
+{
+"r": "casa",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146510",
+"c": "https://www.alloschool.com/element/146511"
+},
+{
+"r": "marrakech",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146512"
+},
+{
+"r": "draa",
+"y": 2023,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-histoire-geographie",
+"p": 1,
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2023#matiere-histoire-geographie"
+},
+{
+"r": "souss",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146513",
+"c": "https://www.alloschool.com/element/146514"
+},
+{
+"r": "guelmim",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146515",
+"c": "https://www.alloschool.com/element/146516"
+},
+{
+"r": "tanger",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146489",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-histoire-geographie"
+},
+{
+"r": "oriental",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146490",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-histoire-geographie"
+},
+{
+"r": "fes",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146491",
+"c": "https://www.alloschool.com/element/146492"
+},
+{
+"r": "rabat",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146493",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-histoire-geographie"
+},
+{
+"r": "beni",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146494"
+},
+{
+"r": "casa",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146495",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-histoire-geographie"
+},
+{
+"r": "marrakech",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146497",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-histoire-geographie"
+},
+{
+"r": "draa",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146496",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-histoire-geographie"
+},
+{
+"r": "souss",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146498",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-histoire-geographie"
+},
+{
+"r": "guelmim",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146499",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-histoire-geographie"
+},
+{
+"r": "laayoune",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146500"
+},
+{
+"r": "dakhla",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146501",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-histoire-geographie"
+},
+{
+"r": "tanger",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144265",
+"c": "https://www.alloschool.com/element/144266"
+},
+{
+"r": "fes",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144272",
+"c": "https://www.alloschool.com/element/144274"
+},
+{
+"r": "rabat",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144277",
+"c": "https://www.alloschool.com/element/144278"
+},
+{
+"r": "beni",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144275",
+"c": "https://www.alloschool.com/element/144276"
+},
+{
+"r": "casa",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144281",
+"c": "https://www.alloschool.com/element/144282"
+},
+{
+"r": "marrakech",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144264"
+},
+{
+"r": "draa",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144279",
+"c": "https://www.alloschool.com/element/144280"
+},
+{
+"r": "souss",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144283",
+"c": "https://www.alloschool.com/element/144284"
+},
+{
+"r": "guelmim",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144262",
+"c": "https://www.alloschool.com/element/144263"
+},
+{
+"r": "laayoune",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144269",
+"c": "https://www.alloschool.com/element/144270"
+},
+{
+"r": "dakhla",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144267",
+"c": "https://www.alloschool.com/element/144268"
+}
+],
+"local": [
+{
+"y": 2024,
+"n": "تانسيفت",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-histoire-geographie",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-histoire-geographie",
+"p": 1
+},
+{
+"y": 0,
+"n": "نموذج امتحان محلي 1",
+"s": "https://www.alloschool.com/element/132535",
+"vp": "https://www.alloschool.com/element/133429"
+},
+{
+"y": 0,
+"n": "نموذج امتحان محلي 2",
+"s": "https://www.alloschool.com/element/132536",
+"vp": "https://www.alloschool.com/element/133465"
+},
+{
+"y": 0,
+"n": "نموذج امتحان محلي 3",
+"s": "https://www.alloschool.com/element/132537",
+"vp": "http://www.alloschool.com/element/133466"
+},
+{
+"y": 0,
+"n": "Autres examens locaux (44 documents)",
+"s": "https://www.9raya.ma/college/3ac/histoire-geographie/devoirs-et-examens/page-5#groupe-local",
+"p": 1
+}
+]
+},
+"is": {
+"regional": [
+{
+"r": "tanger",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146571"
+},
+{
+"r": "oriental",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146572"
+},
+{
+"r": "fes",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146573"
+},
+{
+"r": "rabat",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146574"
+},
+{
+"r": "beni",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146575"
+},
+{
+"r": "casa",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146576"
+},
+{
+"r": "marrakech",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146577"
+},
+{
+"r": "draa",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146578"
+},
+{
+"r": "souss",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146579"
+},
+{
+"r": "guelmim",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146580"
+},
+{
+"r": "laayoune",
+"y": 2025,
+"s": "https://www.alloschool.com/element/146581"
+},
+{
+"r": "tanger",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146559",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-education-islamique"
+},
+{
+"r": "oriental",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146560",
+"c": "https://www.alloschool.com/element/146561"
+},
+{
+"r": "fes",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146562",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-education-islamique"
+},
+{
+"r": "rabat",
+"y": 2024,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-education-islamique",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2024#matiere-education-islamique",
+"p": 1
+},
+{
+"r": "casa",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146563",
+"c": "https://www.alloschool.com/element/146564"
+},
+{
+"r": "marrakech",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146565",
+"c": "https://www.alloschool.com/element/146566"
+},
+{
+"r": "souss",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146567",
+"c": "https://www.alloschool.com/element/146568"
+},
+{
+"r": "laayoune",
+"y": 2024,
+"s": "https://www.alloschool.com/element/146569"
+},
+{
+"r": "tanger",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146541",
+"c": "https://www.alloschool.com/element/146542"
+},
+{
+"r": "oriental",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146543",
+"c": "https://www.alloschool.com/element/146544"
+},
+{
+"r": "fes",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146545",
+"c": "https://www.alloschool.com/element/146546"
+},
+{
+"r": "beni",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146547"
+},
+{
+"r": "casa",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146548",
+"c": "https://www.alloschool.com/element/146549"
+},
+{
+"r": "marrakech",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146550"
+},
+{
+"r": "draa",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146551",
+"c": "https://www.alloschool.com/element/146552"
+},
+{
+"r": "souss",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146553",
+"c": "https://www.alloschool.com/element/146554"
+},
+{
+"r": "guelmim",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146555",
+"c": "https://www.alloschool.com/element/146556"
+},
+{
+"r": "dakhla",
+"y": 2023,
+"s": "https://www.alloschool.com/element/146557"
+},
+{
+"r": "tanger",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146534",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique"
+},
+{
+"r": "oriental",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146537",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique"
+},
+{
+"r": "fes",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146532",
+"c": "https://www.alloschool.com/element/146533"
+},
+{
+"r": "rabat",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146538",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique"
+},
+{
+"r": "beni",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146536"
+},
+{
+"r": "casa",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146539",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique"
+},
+{
+"r": "marrakech",
+"y": 2022,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique",
+"p": 1
+},
+{
+"r": "draa",
+"y": 2022,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique",
+"p": 1
+},
+{
+"r": "souss",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146535",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique"
+},
+{
+"r": "guelmim",
+"y": 2022,
+"s": "https://www.alloschool.com/element/146531",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique"
+},
+{
+"r": "laayoune",
+"y": 2022,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique",
+"p": 1
+},
+{
+"r": "dakhla",
+"y": 2022,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique",
+"c": "https://www.9raya.ma/college/3ac/examen-regional/2022#matiere-education-islamique",
+"p": 1
+},
+{
+"r": "tanger",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144324",
+"c": "https://www.alloschool.com/element/144325"
+},
+{
+"r": "oriental",
+"y": 2021,
+"s": "https://www.9raya.ma/college/3ac/examen-regional/2021#matiere-education-islamique",
+"p": 1
+},
+{
+"r": "fes",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144311",
+"c": "https://www.alloschool.com/element/144312"
+},
+{
+"r": "rabat",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144313",
+"c": "https://www.alloschool.com/element/144314"
+},
+{
+"r": "beni",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144315",
+"c": "https://www.alloschool.com/element/144316"
+},
+{
+"r": "casa",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144309",
+"c": "https://www.alloschool.com/element/144310"
+},
+{
+"r": "marrakech",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144323"
+},
+{
+"r": "draa",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144305",
+"c": "https://www.alloschool.com/element/144306"
+},
+{
+"r": "souss",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144307",
+"c": "https://www.alloschool.com/element/144308"
+},
+{
+"r": "guelmim",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144321",
+"c": "https://www.alloschool.com/element/144322"
+},
+{
+"r": "laayoune",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144319",
+"c": "https://www.alloschool.com/element/144320"
+},
+{
+"r": "dakhla",
+"y": 2021,
+"s": "https://www.alloschool.com/element/144317",
+"c": "https://www.alloschool.com/element/144318"
+}
+],
+"local": [
+{
+"y": 2022,
+"n": "خالد بن الوليد، وزان",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"p": 1
+},
+{
+"y": 2022,
+"n": "عبد القادر الساحلي، العرائش",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"p": 1
+},
+{
+"y": 2022,
+"n": "أحمد الراشدي، القصر الكبير",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"p": 1
+},
+{
+"y": 2022,
+"n": "مولاي عبد السلام بن مشيش، العرائش",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"p": 1
+},
+{
+"y": 2022,
+"n": "الإمام مسلم، العرائش",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"p": 1
+},
+{
+"y": 2022,
+"n": "حافظ إبراهيم، خريبكة",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"p": 1
+},
+{
+"y": 2022,
+"n": "ثانوية محمد السادس",
+"s": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"c": "https://www.9raya.ma/college/3ac/examen-local#matiere-education-islamique",
+"p": 1
+},
+{
+"y": 0,
+"n": "نموذج امتحان محلي 1",
+"s": "https://www.alloschool.com/element/140319",
+"vp": "https://www.alloschool.com/element/144697"
+},
+{
+"y": 0,
+"n": "نموذج امتحان محلي 2",
+"s": "https://www.alloschool.com/element/140320",
+"vp": "https://www.alloschool.com/element/144698"
+},
+{
+"y": 0,
+"n": "نموذج امتحان محلي 3",
+"s": "http://www.alloschool.com/element/140321",
+"vp": "https://www.alloschool.com/element/144699"
+},
+{
+"y": 0,
+"n": "Tous les devoirs et examens (409 documents)",
+"s": "https://www.9raya.ma/college/3ac/education-islamique/devoirs-et-examens",
+"p": 1
+}
+]
+}
+}
